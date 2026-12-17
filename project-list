@@ -1,16 +1,9 @@
 proj_map = {
-    'BMON FY24': 'BMON / Mini-Monitor Contract FY24',
-    'BMON FY25': 'BMON / Mini-Monitor Contract FY25',
+    'ACES': 'ACES Heat Pump Assessment Tool',
+    'BMON FY27': 'BMON Contract FY27',
     'ANTHC': 'ANTHC Remote Monitoring Contract',
-    'ANTHC Wind': 'ANTHC Wind Economics Contract',
-    'ANTHC Wind2': 'ACEP Wind Economics Project',
-    'ACEP Pride': 'North Pole and Kotzebue Data Acquisition',
     'AkWarm': 'AkWarm Software Development',
-    'NSHC Dashboard': 'Assistance with BMON for Norton Sound Health Corp.',
-    'CIHA': 'Energy Consulting for Cook Inlet Housing Authority',
-    'HiTemp HP': 'AHS High Temperature Heat Pump Monitoring',
-    'Heat Pump Calc': 'Heat Pump Calculator',
-    'CEA Solar': 'Deerstone CEA Consulting'
+    'Deerstone': 'General Deerstone Consulting'
 }
 
 # For the listed (Project, Task), hours are multiplied by the factor entered below.
