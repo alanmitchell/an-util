@@ -1,3 +1,0 @@
-#!/bin/bash
-cd ~/gdrive/Admin/TimeTracking
-uv run time_report_cmd.py ~/an-util/project-list
